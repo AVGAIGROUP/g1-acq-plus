@@ -1,16 +1,17 @@
 <p align="center">
   <a href="https://x.com/zixunclub">
-    <img alt="今日更新：Ultra 等口子都已经被封堵，还在发掘中，等待新的方案出来" src="./assets/urgent-notice.svg" width="100%" />
+    <img alt="今日更新：目前貌似只有土区 Ultra 5x 还可以开，20x 等口子都已经封堵，还在发掘中，等待新的方案出来" src="./assets/urgent-notice.svg" width="100%" />
   </a>
 </p>
 
-# 🚨 【今日更新 · 2026-12-01】Ultra 等口子都已经被封堵，还在发掘中，等待新的方案出来！
+# 🚨 【今日更新 · 2026-12-01】现在貌似只有「土区 Ultra 5x」还可以开，20x 等口子都已经封堵！
 
 > [!CAUTION]
 > ## 🛑 今日紧急更新（置顶醒目通知）
-> # **Ultra 等口子都已经被封堵，还在发掘中，等待新的方案出来！**
-> - **当前状态**：仓库内此前整理的 **Ultra / Pro 等隐藏优惠口子均已被官方封堵拉闸**，请大家暂停尝试，切勿盲目操作或轻信外部收费代开。
-> - **后续计划**：目前仍在持续逆向与发掘测试中，**等待新的可用方案出来后将第一时间在本仓库及官方推特 [`@zixunclub`](https://x.com/zixunclub) 同步更新**！
+> # **Ultra 20x 等口子都已经被封堵！目前貌似只有「土区 Ultra 5x」还可以开，新方案还在发掘中！**
+> - ✅ **目前仅存可用**：经最新反馈，现在貌似只有 **土区 `Ultra 5x`（20TB）** 还可以正常开通。
+> - ❌ **已封堵通道**：**`Ultra 20x`（30TB）以及其余隐藏免费试用 / 折扣口子均已被官方封堵拉闸**，请暂停盲目尝试，切勿轻信外部收费代开。
+> - ⏳ **后续进展**：目前还在持续发掘与测试中，**等待新的方案出来后将第一时间在本仓库及官方推特 [`@zixunclub`](https://x.com/zixunclub) 同步更新**！
 
 [![Twitter Contact](https://img.shields.io/badge/Twitter_%2F_X-@zixunclub-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/zixunclub)
 
@@ -69,7 +70,7 @@ https://raw.githubusercontent.com/Dgkncn/g1-acq-plus/main/g1-acq-v8.sgmodule
 | :--- | :--- | :--- | :--- |
 | ✅ **100% 存活（默认启用）** | 🔥 **0.05折 / \$0.29 / 1元开 Pro 5TB** (`pro-1yuan`) | `g1.ios.20tb.m.v2` → **`com.google.gemini.2tb.ai.m.3month_ip_99p`** | **实测弹窗成功**！进升级页点 **Ultra 5x (20TB)**，Apple 弹窗显示 **`Google AI Pro (5 TB)`**：<br>• 🇺🇸 美区 Apple ID：**US\$0.29/月 × 3个月**（约 ¥2/月）<br>• 🇮🇳 印区 Apple ID：**₹10/月 × 3个月**（≈ \$0.11/月，**0.05 折**）<br>• 🇮🇩 印尼区 Apple ID：**Rp 3,000/月 × 3个月**（≈ \$0.18/月，**0.1 折**）<br>• 🇸🇬 新加坡 Apple ID：**S\$0.48/月 × 3个月**（**0.17 折**） |
 | ✅ **100% 存活（备选槽位）** | 🔥 **0.05折 / \$0.29 / 1元开 Pro 5TB** (`pro-1yuan-from-2tb`) | `g1.ios.2tb.ai.m` → **`com.google.gemini.2tb.ai.m.3month_ip_99p`** | **实测存活**！仅单条改写 Pro 按月槽位（不改年付避免同 ID 冲突），进升级页选「按月」点 **Pro 5TB** 即可弹窗 |
-| ✅ **100% 存活（真 Ultra 唯一低价）** | 🇹🇷 **土区真 Ultra 30TB (20x) & 20TB 老定价直购** (`tr-ultra-legacy`) | `g1.ios.30tb.ai.pro.m` → **`g1.ios.30tb.m`**<br>`g1.ios.20tb.m.v2` → **`g1.ios.20tb.m`** | **实测弹窗成功**！需配合 **土区 Apple ID**：<br>• **真 Ultra 30TB (20x)**：**₺2,949.99/月（≈ ¥585/月，3 折）**<br>• **真 Ultra 20TB (5x)**：**₺1,989.99/月（≈ ¥395/月，4.1 折）**<br>*(注：若用美区 Apple ID 点此模板，弹窗会显示美区老档原价 \$99.99)* |
+| ⚠️ **仅剩土区 5x 存活（20x 已封堵）** | 🇹🇷 **土区真 Ultra 20TB (5x) 老定价直购** (`tr-ultra-legacy`) | ~~`g1.ios.30tb.ai.pro.m` → `g1.ios.30tb.m`~~（已封堵）<br>`g1.ios.20tb.m.v2` → **`g1.ios.20tb.m`** | **12-01 最新状态**（需配合 **土区 Apple ID**）：<br>• ❌ ~~**真 Ultra 30TB (20x)**~~：**已被封堵失效**<br>• ✅ **真 Ultra 20TB (5x)**：**目前貌似仅剩土区 5x 还可以开（₺1,989.99/月 ≈ ¥395/月）** |
 | ⚠️ **可弹窗但促销已停** | ~~💎 2TB / Pro 5TB · 全年 12个月 1折 (90p)~~ (`pro-12months-90p`) | ~~`g1.ios.2tb.ai.m` → `g1.2tb.ai.12months_ip_90p`~~ | **iOS 端实测促销已关**：商品 ID 在 Apple Store 仍存在可弹窗，但首年 \$1.99 促销属性已被关闭，iOS 弹窗直接回退显示原价 **US\$19.99/月**（Android Play 端仍可用） |
 | ❌ **已拉闸下架** | ~~⚡ 真 Ultra 20TB / 30TB · 三个月 2.5折 (75p)~~ (`ultra-75p`) | ~~`g1.ios.20tb.m.v2` → `g1.20tb.3months_ip_75p.acq`~~<br>~~`g1.ios.30tb.ai.pro.m` → `g1.ai.ultra.3months_ip_75p.acq`~~ | **实测已拉闸**：Apple Store 已下架 `.acq` 75p 商品，点击直接报 `购买交易未完成` |
 | ❌ **已拉闸下架** | ~~🎁 真 Ultra 20TB / 30TB · 1个月 \$0 免费试用~~ (`ultra-1m-free`) | ~~`g1.ios.20tb.m.v2` → `g1.20tb.1month_eft.acq`~~<br>~~`g1.ios.30tb.ai.pro.m` → `g1.ai.ultra.1month_eft.acq`~~ | **实测已拉闸**：iOS 端点击报 `购买交易未完成` |
