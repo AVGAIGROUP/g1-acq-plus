@@ -1,8 +1,4 @@
-<p align="center">
-  <a href="https://x.com/zixunclub">
-    <img alt="今日更新 v9.7.0：土区～三折～ 30TB 新 SKU com.google.one.30tb.m 与 com.google.GoogleMobile.30tb.m 已替换上线" src="./assets/urgent-notice.svg" width="100%" />
-  </a>
-</p>
+
 
 # 🇹🇷 【今日更新 · 2026-12-01 · `v9.7.0`】土区～三折～ 30TB 新 SKU 已替换上线！
 
