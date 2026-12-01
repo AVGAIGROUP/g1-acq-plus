@@ -1,3 +1,24 @@
+<p align="center">
+  <a href="https://x.com/zixunclub">
+    <img alt="今日更新：Ultra 等口子都已经被封堵，还在发掘中，等待新的方案出来" src="./assets/urgent-notice.svg" width="100%" />
+  </a>
+</p>
+
+# 🚨 【今日更新 · 2026-12-01】Ultra 等口子都已经被封堵，还在发掘中，等待新的方案出来！
+
+> [!CAUTION]
+> ## 🛑 今日紧急更新（置顶醒目通知）
+> # **Ultra 等口子都已经被封堵，还在发掘中，等待新的方案出来！**
+> - **当前状态**：仓库内此前整理的 **Ultra / Pro 等隐藏优惠口子均已被官方封堵拉闸**，请大家暂停尝试，切勿盲目操作或轻信外部收费代开。
+> - **后续计划**：目前仍在持续逆向与发掘测试中，**等待新的可用方案出来后将第一时间在本仓库及官方推特 [`@zixunclub`](https://x.com/zixunclub) 同步更新**！
+
+[![Twitter Contact](https://img.shields.io/badge/Twitter_%2F_X-@zixunclub-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/zixunclub)
+
+> 🐦 **有任何问题联系推特：[https://x.com/zixunclub](https://x.com/zixunclub)（`@zixunclub`）**  
+> ✦ **作者 / 归属**：`nnnnbbbplus`（[@Dgkncn](https://github.com/Dgkncn)）
+
+---
+
 # G1 ACQ Plus (`v9.6.0`) — Google AI Pro (5TB) & Ultra (20TB / 30TB) 全平台隐藏优惠终极工具箱（iOS 小火箭模块 + Android MuMu 脚本强拉）
 
 > **开源出处与致谢（Attribution & Credits）**
@@ -153,9 +174,15 @@ adb shell "su -c 'am start -n com.google.android.apps.subscriptions.red/com.goog
 
 ---
 
+## 📬 联系方式与问题反馈 (Contact & Links)
+
+- 🐦 **有问题联系推特 / X**：[https://x.com/zixunclub](https://x.com/zixunclub)（`@zixunclub`）
+- 🤝 **友情链接**：[LinuxDo 开源社区 (https://linux.do/)](https://linux.do/)
+- ⭐ 如果本项目对你有帮助，欢迎点个 **Star** 支持！
+
 <div align="center">
 
-# 📢 **有问题联系推特：[https://x.com/zixunclub](https://x.com/zixunclub)**
+### 📢 **有任何问题联系推特：[https://x.com/zixunclub](https://x.com/zixunclub)**
 
 [![Twitter Follow](https://img.shields.io/badge/X%20(Twitter)-%40zixunclub-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/zixunclub)
 
